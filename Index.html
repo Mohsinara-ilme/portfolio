@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Mohsinara Ilme</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="stylesheet.css">
+
+    <!-- Typed.js CDN for typing effect -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Mohsinara Ilme</h1>
+            <h3>And I'm a <span id="typed"></span></h3>
+            <p>I design clean & modern websites.<br>Experienced with HTML, CSS & JavaScript.</p>
+
+            <div class="btn-box">
+                <a href="#projects">My Work</a>
+                <a href="#contact">Hire Me</a>
+            </div>
+
+            <div class="home-sci">
+                <a href="#">Facebook</a>
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <img src="medp.jpg" alt="Mohsinara Ilme" class="profile-pic">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            Currently I'm studying at Daffodil International University. Also I am a passionate web designer who loves creating beautiful user interfaces. I enjoy coding, learning new technologies, and building projects.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Web Design</li>
+            <li>UI / UX Design</li>
+        </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+        <h2>My Portfolio</h2>
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio website.</p>
+        </div>
+        <div class="project">
+            <h3>Landing Page</h3>
+            <p>Business landing page design.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: mohsinarailme@gmail.com</p>
+        <p>Phone: +8801891955402</p>
+    </section>
+
+    <!-- JS for Typed Effect -->
+    <script>
+        var typed = new Typed('#typed', {
+            strings: ['Web Designer', 'Front-End Developer', 'UI/UX Enthusiast'],
+            typeSpeed: 60,
+            backSpeed: 40,
+            loop: true
+        });
+    </script>
+
+</body>
+
+</html>
